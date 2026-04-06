@@ -545,13 +545,26 @@ body {
   font-size: 11px;
   font-weight: 300;
   letter-spacing: 0.08em;
-  color: var(--text-dim);
-  opacity: 0.4;
+  color: var(--gold);
+  opacity: 0.75;
 }
 
 /* ══ MOBILE ══ */
 @media (max-width: 640px) {
-  .hero { padding: 80px 20px 80px; min-height: auto; }
+  .hero {
+    padding: 60px 20px 60px;
+    min-height: auto;
+    justify-content: flex-start;
+    padding-top: 72px;
+  }
+  /* Pull scroll cue out of absolute flow on mobile so it doesn't overlap */
+  .scroll-cue {
+    position: static;
+    transform: none;
+    margin-top: 36px;
+    left: auto;
+    bottom: auto;
+  }
   .hero-title { font-size: 34px; }
   .hero-subtitle { font-size: 15px; }
   .alch-symbol { width: 48px; height: 48px; }
